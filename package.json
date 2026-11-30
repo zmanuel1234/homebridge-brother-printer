@@ -1,8 +1,8 @@
 {
   "name": "homebridge-brother-printer",
   "displayName": "Brother Printer",
-  "version": "0.14.0",
-  "description": "Printers in HomeKit, any make (Brother in most detail): printing state, problem alerts, toner or ink levels and paper trays, read locally over SNMP or IPP (AirPrint).",
+  "version": "0.14.1",
+  "description": "Printers in HomeKit, any make (Brother in most detail): printing state, problem alerts, toner or ink levels and paper trays. Fully local, over SNMP or IPP (AirPrint).",
   "author": "Manuel Zamfir",
   "license": "MIT",
   "homepage": "https://github.com/zmanuel1234/homebridge-brother-printer#readme",
