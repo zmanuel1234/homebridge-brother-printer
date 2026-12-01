@@ -502,4 +502,4 @@ Each version has a section in `CHANGELOG.md`: `## 1.2.3 - date`, an optional one
 
 ## License
 
-MIT
+Apache-2.0.
